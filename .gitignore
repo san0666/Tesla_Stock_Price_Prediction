@@ -1,0 +1,25 @@
+# Python
+*.pyc
+__pycache__/
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Data and Model Files
+# We usually ignore data that can be re-downloaded/re-generated
+# Since Tesla_processed.csv seems to be a derived file, you might want to ignore it
+# but TSLA.csv (raw data) might be included. I'll leave .csv files OUT of the ignore for now.
+# But highly recommend ignoring large models/checkpoints
+*.h5
+*.pkl
+*.pth
+*.zip
+*.tar.gz
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Visual Studio Code
+.vscode/
